@@ -1,0 +1,324 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Breathing Exercises — GotMind Zen</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="596c3c35d2df3de2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D98A5F',
+        'light-primary': '#134235',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2D5A4C',
+        'light-on-primary-container': '#A0CFBE',
+        'light-secondary': '#8E4D27',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFAA7D',
+        'light-on-secondary-container': '#793C18',
+        'light-tertiary': '#5A2F29',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#75453F',
+        'light-on-tertiary-container': '#F7B6AD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAF8',
+        'light-on-background': '#191C1B',
+        'light-surface': '#F8FAF8',
+        'light-surface-dim': '#D8DAD9',
+        'light-surface-bright': '#F8FAF8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F2',
+        'light-surface-container': '#ECEEEC',
+        'light-surface-container-high': '#E6E9E7',
+        'light-surface-container-highest': '#E1E3E1',
+        'light-on-surface': '#191C1B',
+        'light-surface-variant': '#DCE4DF',
+        'light-on-surface-variant': '#404945',
+        'light-outline': '#717975',
+        'light-outline-variant': '#C0C8C3',
+        'light-inverse-surface': '#2E3130',
+        'light-inverse-on-surface': '#EFF1EF',
+        'light-inverse-primary': '#A1D1BF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#A1D1BF',
+        'dark-on-primary': '#04382B',
+        'dark-primary-container': '#2D5A4C',
+        'dark-on-primary-container': '#A0CFBE',
+        'dark-secondary': '#FFB690',
+        'dark-on-secondary': '#542100',
+        'dark-secondary-container': '#713612',
+        'dark-on-secondary-container': '#F5A174',
+        'dark-tertiary': '#F8B7AE',
+        'dark-on-tertiary': '#4D2520',
+        'dark-tertiary-container': '#75453F',
+        'dark-on-tertiary-container': '#F7B6AD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111413',
+        'dark-on-background': '#E1E3E1',
+        'dark-surface': '#111413',
+        'dark-surface-dim': '#111413',
+        'dark-surface-bright': '#363A39',
+        'dark-surface-container-lowest': '#0B0F0E',
+        'dark-surface-container-low': '#191C1B',
+        'dark-surface-container': '#1D201F',
+        'dark-surface-container-high': '#272B2A',
+        'dark-surface-container-highest': '#323534',
+        'dark-on-surface': '#E1E3E1',
+        'dark-surface-variant': '#404945',
+        'dark-on-surface-variant': '#C0C8C3',
+        'dark-outline': '#8A938E',
+        'dark-outline-variant': '#404945',
+        'dark-inverse-surface': '#E1E3E1',
+        'dark-inverse-on-surface': '#2E3130',
+        'dark-inverse-primary': '#3A6758',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'breath-cycle': '4000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'breath-cycle': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'breath-cycle': 'cubic-bezier(0.45, 0, 0.55, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes gentleBreathe {
+      0%, 100% { transform: scale(0.82); opacity: 0.85; }
+      50% { transform: scale(1.12); opacity: 1; }
+    }
+    .breath-circle-active {
+      animation: gentleBreathe 8s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .breath-circle-active { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-light-surface flex flex-col justify-between">
+    <!-- Contextual Task Flow Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <a href="../zen-home/ZenHome.html" aria-label="Back to Zen Home" class="inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface w-11 h-11 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+      </a>
+
+      <h1 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Breathing</h1>
+
+      <button id="audio-toggle" type="button" aria-pressed="true" aria-label="Toggle audio guidance" onclick="toggleAudio()" class="inline-flex items-center justify-center rounded-full bg-light-surface-variant text-light-primary w-11 h-11 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        <span id="audio-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">volume_up</span>
+      </button>
+    </header>
+
+    <!-- Main Breathing Experience -->
+    <main class="flex-1 px-page-margin pt-gutter-sm pb-gutter-xl flex flex-col justify-between gap-gutter-lg">
+      <!-- Technique Selector Pills -->
+      <section class="flex flex-col gap-gutter-sm" aria-label="Breathing technique">
+        <div class="flex flex-wrap gap-gutter-sm">
+          <button type="button" data-tech="relaxing" onclick="selectTechnique(&#39;relaxing&#39;, &#39;4s in · 6s out&#39;, 4, 6)" class="tech-pill rounded-full bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs min-h-[36px] font-body text-label-md transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Relaxing</span>
+          </button>
+          <button type="button" data-tech="slow" onclick="selectTechnique(&#39;slow&#39;, &#39;5s in · 5s out&#39;, 5, 5)" class="tech-pill rounded-full bg-light-surface-container text-light-on-surface px-gutter-md py-gutter-xs min-h-[36px] font-body text-label-md transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Slow</span>
+          </button>
+          <button type="button" data-tech="equal" onclick="selectTechnique(&#39;equal&#39;, &#39;4s in · 4s out&#39;, 4, 4)" class="tech-pill rounded-full bg-light-surface-container text-light-on-surface px-gutter-md py-gutter-xs min-h-[36px] font-body text-label-md transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Equal-length</span>
+          </button>
+          <button type="button" data-tech="box" onclick="selectTechnique(&#39;box&#39;, &#39;4s in · 4s hold · 4s out · 4s hold&#39;, 4, 4)" class="tech-pill rounded-full bg-light-surface-container text-light-on-surface px-gutter-md py-gutter-xs min-h-[36px] font-body text-label-md transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Box (optional)</span>
+          </button>
+          <button type="button" data-tech="custom" onclick="selectTechnique(&#39;custom&#39;, &#39;Custom pace&#39;, 4, 6)" class="tech-pill rounded-full bg-light-surface-container text-light-on-surface px-gutter-md py-gutter-xs min-h-[36px] font-body text-label-md transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Custom</span>
+          </button>
+        </div>
+        <p id="pace-caption" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">4s in · 6s out · No breath hold needed</p>
+      </section>
+
+      <!-- Visual Breathing Guide -->
+      <section class="flex flex-col items-center justify-center py-gutter-lg gap-gutter-md" aria-live="polite">
+        <div class="relative w-64 h-64 flex items-center justify-center">
+          <!-- Outer soft aura -->
+          <div class="absolute inset-0 rounded-full bg-light-surface-variant opacity-50"></div>
+          <!-- Expanding & contracting guide circle -->
+          <div id="breath-circle" class="breath-circle-active w-48 h-48 rounded-full bg-light-primary text-light-on-primary flex flex-col items-center justify-center gap-gutter-xs shadow-sm">
+            <span id="breath-phase" class="font-headline text-headline-lg text-light-on-primary" data-design-text-token="headline-lg">Inhale</span>
+            <span id="breath-timer" class="font-mono text-mono-md text-light-on-primary tabular-nums" data-design-text-token="mono-md">02:45</span>
+          </div>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant text-center max-w-xs text-pretty" data-design-text-token="body-md">
+          Follow the circle at your own pace. Return to natural breathing whenever you wish.
+        </p>
+      </section>
+
+      <!-- Custom Intervals Panel (shown when Custom is selected) -->
+      <section id="custom-panel" hidden class="rounded-lg bg-light-surface-container-lowest p-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Inhale seconds</span>
+          <span id="inhale-val" class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">4s</span>
+        </div>
+        <input id="inhale-range" type="range" min="2" max="8" value="4" oninput="updateCustom()" class="w-full accent-light-primary">
+        <div class="flex items-center justify-between">
+          <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Exhale seconds</span>
+          <span id="exhale-val" class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">6s</span>
+        </div>
+        <input id="exhale-range" type="range" min="2" max="10" value="6" oninput="updateCustom()" class="w-full accent-light-primary">
+      </section>
+
+      <!-- Duration & Controls -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Duration</span>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" onclick="setDuration(1, this)" class="dur-btn rounded-full bg-light-surface-container px-gutter-md py-gutter-xs font-mono text-mono-md text-light-on-surface tabular-nums">1m</button>
+            <button type="button" onclick="setDuration(3, this)" class="dur-btn rounded-full bg-light-surface-variant px-gutter-md py-gutter-xs font-mono text-mono-md text-light-primary tabular-nums">3m</button>
+            <button type="button" onclick="setDuration(5, this)" class="dur-btn rounded-full bg-light-surface-container px-gutter-md py-gutter-xs font-mono text-mono-md text-light-on-surface tabular-nums">5m</button>
+            <button type="button" onclick="setDuration(10, this)" class="dur-btn rounded-full bg-light-surface-container px-gutter-md py-gutter-xs font-mono text-mono-md text-light-on-surface tabular-nums">10m</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <button id="pause-btn" type="button" onclick="togglePause()" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm min-h-[48px] font-body text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+            <span id="pause-icon" class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">pause</span>
+            <span id="pause-label" data-design-text-token="label-lg">Pause</span>
+          </button>
+
+          <button type="button" onclick="stopBreathing()" class="inline-flex items-center justify-center gap-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface px-gutter-lg py-gutter-sm min-h-[48px] font-body text-label-lg transition-colors duration-state-change hover:bg-light-surface-variant">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">stop</span>
+            <span data-design-text-token="label-lg">Stop</span>
+          </button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    var active = true;
+    var audioOn = true;
+    function selectTechnique(id, label, inh, exh) {
+      document.querySelectorAll('.tech-pill').forEach(function (el) {
+        var isMatch = el.getAttribute('data-tech') === id;
+        el.className = isMatch
+          ? 'tech-pill rounded-full bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs min-h-[36px] font-body text-label-md transition-colors duration-state-change'
+          : 'tech-pill rounded-full bg-light-surface-container text-light-on-surface px-gutter-md py-gutter-xs min-h-[36px] font-body text-label-md transition-colors duration-state-change';
+      });
+      var customPanel = document.getElementById('custom-panel');
+      customPanel.hidden = id !== 'custom';
+      document.getElementById('pace-caption').textContent = label + (id === 'box' ? '' : ' · No breath hold needed');
+      document.getElementById('breath-circle').style.animationDuration = (inh + exh) + 's';
+    }
+    function updateCustom() {
+      var inh = parseInt(document.getElementById('inhale-range').value, 10);
+      var exh = parseInt(document.getElementById('exhale-range').value, 10);
+      document.getElementById('inhale-val').textContent = inh + 's';
+      document.getElementById('exhale-val').textContent = exh + 's';
+      document.getElementById('pace-caption').textContent = inh + 's in · ' + exh + 's out · Custom pace';
+      document.getElementById('breath-circle').style.animationDuration = (inh + exh) + 's';
+    }
+    function setDuration(mins, btn) {
+      document.querySelectorAll('.dur-btn').forEach(function (el) {
+        el.className = 'dur-btn rounded-full bg-light-surface-container px-gutter-md py-gutter-xs font-mono text-mono-md text-light-on-surface tabular-nums';
+      });
+      btn.className = 'dur-btn rounded-full bg-light-surface-variant px-gutter-md py-gutter-xs font-mono text-mono-md text-light-primary tabular-nums';
+      document.getElementById('breath-timer').textContent = (mins < 10 ? '0' + mins : mins) + ':00';
+    }
+    function togglePause() {
+      active = !active;
+      var circle = document.getElementById('breath-circle');
+      circle.style.animationPlayState = active ? 'running' : 'paused';
+      document.getElementById('pause-icon').textContent = active ? 'pause' : 'play_arrow';
+      document.getElementById('pause-label').textContent = active ? 'Pause' : 'Resume';
+    }
+    function stopBreathing() {
+      active = false;
+      var circle = document.getElementById('breath-circle');
+      circle.classList.remove('breath-circle-active');
+      document.getElementById('breath-phase').textContent = 'Natural breath';
+      document.getElementById('pause-icon').textContent = 'play_arrow';
+      document.getElementById('pause-label').textContent = 'Start';
+    }
+    function toggleAudio() {
+      audioOn = !audioOn;
+      document.getElementById('audio-icon').textContent = audioOn ? 'volume_up' : 'volume_off';
+      document.getElementById('audio-toggle').setAttribute('aria-pressed', String(audioOn));
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">GotMind</string>
+    <string name="mode_mind">Mind</string>
+    <string name="mode_zen">Zen</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_meditate">Meditate</string>
+    <string name="nav_sounds">Sounds</string>
+    <string name="nav_journey">Journey</string>
+    <string name="cd_personal_zen_progress">Personal Zen Progress</string>
+    <string name="cd_back_to_zen_home">Back to Zen Home</string>
+    <string name="cd_toggle_audio">Toggle audio guidance</string>
+    <string name="zen_home_greeting">Find Your Calm.</string>
+    <string name="zen_home_subtitle">Take a moment for yourself.</string>
+    <string name="zen_home_breath_reset">1-minute breath reset</string>
+    <string name="zen_home_todays_suggestion">TODAY\'S SUGGESTION</string>
+    <string name="zen_home_moment_of_calm">A Moment of Calm</string>
+    <string name="zen_home_moment_of_calm_desc">A gentle 5-minute guided meditation to reset and refocus.</string>
+    <string name="zen_home_five_minutes">5 minutes</string>
+    <string name="zen_home_begin">Begin</string>
+    <string name="zen_home_explore_zen">Explore Zen</string>
+    <string name="zen_home_free_no_streaks">Free · No streaks</string>
+    <string name="breathing_title">Breathing</string>
+    <string name="meditate_title">Guided Meditation</string>
+    <string name="meditate_subtitle">Choose what you want to accomplish today.</string>
+    <string name="soundscapes_title">Soundscapes</string>
+    <string name="soundscapes_subtitle">Tap to layer sounds or play continuously.</string>
+    <string name="quiet_time_title">Quiet Time</string>
+    <string name="mindfulness_title">Mindfulness</string>
+    <string name="mindfulness_heading">Short Activities</string>
+    <string name="journey_title">Your Zen Journey</string>
+    <string name="journey_subtitle">Your quiet moments, at your own pace. No streaks or pressure.</string>
+</resources>

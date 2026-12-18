@@ -1,0 +1,6 @@
+{
+  "name": "GotMind",
+  "description": "A serene mindfulness and meditation companion featuring guided meditations, breathing exercises, layered nature soundscapes, quiet time timers, and gentle personal progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
